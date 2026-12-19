@@ -1,14 +1,44 @@
-<!doctype html>
-<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0e1815"><meta name="description" content="Сад желаний — шахматный салон под открытым небом: мрамор, бронза и живая трава. Сыграйте вдвоём на одном устройстве."><title>Сад желаний · Nocturne Chess Atelier</title><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 44 44'%3E%3Crect width='44' height='44' rx='9' fill='%23152019'/%3E%3Cpath d='M8 31q0-16 20-19-2 17-20 19m2-1 15-14m-1 8 11-5q-1 10-13 11' stroke='%23d6bc83' fill='none'/%3E%3C/svg%3E"><link rel="stylesheet" href="./style.css"></head>
-<body><a class="skip" href="#game">К игре</a>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="leaf" viewBox="0 0 48 48"><g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M8 35c3-15 13-25 29-27-1 14-11 24-25 25M9 38l21-22M17 29l-1-7m6 1 8-1M17 35c8 1 15-2 20-9-8-1-13 0-18 4"/><path d="M7 38l-2 4"/></g></symbol></defs></svg>
-<header><div class="wrap nav"><a class="brand" href="#top"><svg width="36" height="36" aria-hidden="true"><use href="#leaf"/></svg><span>NOCTURNE<small>CHESS ATELIER</small></span></a><nav aria-label="Разделы"><a href="#game">Партия</a><a href="#collection">Коллекция</a><button data-rules>Правила</button></nav><span class="edition">ИЗДАНИЕ <b>01</b></span></div></header>
-<main id="top"><section class="hero"><div class="hero-photo" role="img" aria-label="Мраморная королева с диадемой и бронзовый король в ночном саду"></div><div class="wrap hero-inner"><div class="hero-copy"><p class="eyebrow"><i></i> БОТАНИЧЕСКИЙ ШАХМАТНЫЙ САЛОН</p><h1>Сад <em>желаний</em><span>.</span></h1><p class="lede">Мрамор и бронза встречаются на живой траве. Античные обнажённые статуи в роли фигур — шахматная партия для двоих.</p><a href="#game" class="primary">Сесть за доску <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16"><path d="m3 3 9 9M5 12h7V5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a></div><span class="hero-index">ТАБЛИЦА I <i></i> ЛУННЫЙ САД</span></div></section>
-<section class="wrap game-section" id="game"><div class="section-intro"><div><p class="eyebrow"><i></i> 01 / ИГРОВОЙ СТОЛ</p><h2>Лунная <em>поляна</em></h2></div><span class="mode"><i></i> Вдвоём на одном устройстве</span></div>
-<div class="table-layout"><div class="board-card"><div class="board-top"><span>ПАРТИЯ <strong id="game-number">№ 01</strong></span><button id="flip" title="Развернуть доску"><span aria-hidden="true">↻</span> Развернуть</button><button id="view3d" aria-pressed="false" title="Переключить объёмный вид">▱ 3D-вид</button></div><div class="board-rim"><div class="ranks" id="ranks" aria-hidden="true"></div><div class="board" id="board" role="group" aria-label="Шахматная доска"></div><div class="files" id="files" aria-hidden="true"></div></div><p class="board-hint" id="hint">Выберите свою фигуру, затем поле назначения.</p></div>
-<aside class="sidebar"><section class="turncard"><p class="eyebrow"><i></i> ЗА ДОСКОЙ</p><div class="turn-row"><span id="turnstone" class="stone"></span><h3 id="turntext" aria-live="polite">Ход мрамора</h3></div><p id="turnsub">Мрамор играет белыми.</p><div class="actions"><button class="outline" id="undo">↶ &nbsp; Отменить ход</button><button class="outline" id="restart">Новая партия</button></div></section>
-<section class="scorecard"><div class="box-title"><h3>Журнал партии</h3><span id="count">00</span></div><div class="scroll-log" id="log" aria-live="off"></div></section>
-<div class="material-note"><svg width="36" height="36" aria-hidden="true"><use href="#leaf"/></svg><div><strong>Мрамор × Бронза</strong><p>Две стороны одного сада.</p></div></div></aside></div></section>
-<section class="collection" id="collection"><div class="wrap"><div class="section-intro"><div><p class="eyebrow"><i></i> 02 / КАБИНЕТ СКУЛЬПТУР</p><h2>Коллекция <em>сада</em></h2></div><p>Шесть силуэтов. Откройте фигуру,<br>чтобы рассмотреть её ближе.</p></div><div class="gallery" id="gallery"></div></div></section></main>
-<footer><div class="wrap"><a class="brand" href="#top"><svg width="30" height="30" aria-hidden="true"><use href="#leaf"/></svg><span>NOCTURNE<small>CHESS ATELIER</small></span></a><span>САД ЖЕЛАНИЙ · КОЛЛЕКЦИЯ 01</span><a href="#top">Наверх ↑</a></div></footer>
-<dialog id="dialog"><div class="dialog-wrap"><button id="close" class="x" aria-label="Закрыть">×</button><div id="dialog-body"></div></div></dialog><noscript>Включите JavaScript, чтобы играть и смотреть коллекцию.</noscript><script type="module" src="./app.mjs"></script></body></html>
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#1c1411"><meta name="description" content="Nocturne Chess Atelier: мраморные 3D-шахматы за одним устройством, с резными фигурами, каменными материалами и ореховой доской."><title>NOCTURNE · Мраморные 3D-шахматы</title><link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 42 42'%3E%3Crect width='42' height='42' rx='8' fill='%231f1510'/%3E%3Cpath d='M11 32h20m-16-4h12l2-13-5 5-3-8-3 8-5-5z' stroke='%23ddbe81' fill='none' stroke-width='1.6'/%3E%3C/svg%3E"><link rel="stylesheet" href="./style.css"><link rel="stylesheet" href="./atelier.css"></head>
+<body><a class="skip" href="#game" data-play>К партии</a>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><symbol id="crown" viewBox="0 0 40 40"><g fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"><path d="M9 30h22m-19-4 2-12 4 5 2-10 2 10 4-5 2 12zM12 34h16"/><circle cx="20" cy="7" r="1"/></g></symbol></defs></svg>
+<header class="atelier-nav"><div class="wrap nav"><a class="brand" href="#top" data-cinema aria-label="На заставку"><svg width="34" height="34" aria-hidden="true"><use href="#crown"/></svg><span>NOCTURNE<small>CHESS ATELIER</small></span></a><nav aria-label="Разделы"><a href="#game" data-play>Партия</a><button data-rules>Правила</button></nav><span class="edition">СЕРИЯ <b>02</b></span></div></header>
+<main id="top">
+ <section class="atelier-hero" aria-labelledby="studio-name">
+  <div id="atelier-stage" class="atelier-stage" aria-hidden="true"></div>
+  <div class="hero-screen" aria-hidden="true"></div>
+  <div class="wrap hero-text"><div>
+    <p class="eyebrow"><i></i> CHESS ATELIER / КОЛЛЕКЦИЯ 02</p>
+    <h1 id="studio-name">Мраморные<br><em>шахматы</em><span>.</span></h1>
+    <p class="studio-desc">Резной камень, полированный орех и тёплый свет. Сыграйте вдвоём за одной доской.</p>
+    <a class="primary" data-play href="#game">Играть <svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16"><path d="M3 8h10M8 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.5"/></svg></a>
+  </div></div>
+  <div class="hero-sign"><i></i> МРАМОР · ОНИКС · ОРЕХ</div>
+ </section>
+ <section class="wrap atelier-game" id="game" aria-label="Игровой стол" tabindex="-1">
+  <div class="game-heading"><div><p class="eyebrow"><i></i> 01 / ИГРОВОЙ СТОЛ</p><h2>Каменная <em>партия</em></h2></div><button class="outline" data-cinema title="Вернуть кинематографический вид">↶ &nbsp; Киноракурс</button></div>
+  <div class="table-layout">
+   <div class="board-card atelier-board">
+    <div class="board-top"><span>ПАРТИЯ <strong id="game-number">№ 01</strong></span>
+      <div class="board-actions"><button id="camera-reset" title="Вернуть исходное положение камеры">Камера</button><button id="flip" title="Развернуть доску">↻ Развернуть</button><button id="view3d" aria-pressed="false">3D-вид</button></div>
+    </div>
+    <div id="studio-board" tabindex="0" class="studio-board" aria-label="3D-доска. Стрелки выбирают клетку, Enter делает ход. Перетаскивание вращает камеру, колёсико меняет масштаб." hidden></div>
+    <div class="board-rim" id="flat-rim"><div class="ranks" id="ranks" aria-hidden="true"></div><div class="board" id="board" role="group" aria-label="Шахматная доска"></div><div class="files" id="files" aria-hidden="true"></div></div>
+    <p class="board-hint" id="hint">Выберите свою фигуру, затем поле назначения.</p>
+    <div class="atelier-controls"><span>Перетащите для вращения · Колесо или щипок для зума</span><div><button id="zoom-out" title="Отдалить">−</button><button id="zoom-in" title="Приблизить">+</button></div></div>
+   </div>
+   <aside class="sidebar">
+    <section class="turncard"><p class="eyebrow"><i></i> ЗА ДОСКОЙ</p><div class="turn-row"><span id="turnstone" class="stone"></span><h3 id="turntext" aria-live="polite">Ход мрамора</h3></div><p id="turnsub">Мрамор играет белыми.</p><div class="actions"><button class="outline" id="undo">↶ &nbsp; Отменить ход</button><button class="outline" id="restart">Новая партия</button></div></section>
+    <section class="scorecard"><div class="box-title"><h3>Журнал партии</h3><span id="count">00</span></div><div class="scroll-log" id="log" aria-live="off"></div></section>
+    <section class="atelier-settings"><div class="box-title"><h3>Отделка</h3><span>02</span></div>
+    <div class="material-options">
+      <label>Светлые<select id="white-material"><option value="ivory">Кремовый мрамор</option><option value="onyx">Белый оникс</option><option value="amber">Янтарный мрамор</option><option value="granite">Гранит</option><option value="black">Чёрный оникс</option></select></label>
+      <label>Тёмные<select id="black-material"><option value="black">Чёрный оникс</option><option value="amber">Янтарный мрамор</option><option value="granite">Гранит</option><option value="ivory">Кремовый мрамор</option><option value="onyx">Белый оникс</option></select></label>
+      <label>Графика<select id="quality"><option value="auto">Авто</option><option value="high">Высокая</option><option value="low">Экономная</option></select></label>
+    </div></section>
+   </aside>
+  </div>
+ </section>
+</main>
+<footer><div class="wrap"><a class="brand" href="#top" data-cinema><svg width="32" height="32" aria-hidden="true"><use href="#crown"/></svg><span>NOCTURNE<small>CHESS ATELIER</small></span></a><span>МРАМОРНАЯ КОЛЛЕКЦИЯ · 02</span><button class="quiet" data-rules>Правила ↗</button></div></footer>
+<dialog id="dialog"><div class="dialog-wrap"><button id="close" class="x" aria-label="Закрыть">×</button><div id="dialog-body"></div></div></dialog><noscript>Включите JavaScript, чтобы играть.</noscript><script type="module" src="./app.mjs"></script></body></html>
+

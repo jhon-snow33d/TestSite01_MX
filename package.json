@@ -1,1 +1,1 @@
-{"name":"nocturne-garden-chess","version":"1.0.0","private":true,"type":"module","description":"Автономный шахматный салон «Сад желаний»","scripts":{"start":"node server.mjs","test":"node --test tests.mjs"},"engines":{"node":">=20"},"dependencies":{"three":"^0.180.0"}}
+{"name":"nocturne-garden-chess","version":"1.0.0","private":true,"type":"module","description":"Автономный шахматный салон «Сад желаний»","scripts":{"start":"node server.mjs","test":"node --test tests.mjs"},"engines":{"node":">=20"}}

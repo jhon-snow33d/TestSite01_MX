@@ -1,0 +1,86 @@
+:root{--bg:#151010;--panel:#231a16;--line:#48382c;--muted:#b8a89a;--cream:#f5eadd;--gold:#e4be80;--darkergold:#a67b4e;--pad:clamp(19px,5vw,72px);color-scheme:dark}
+body{background:#161111;color:var(--cream)}
+body:has(dialog[open]){overflow:hidden}
+.atelier-nav{background:#1e1614;border-color:#3b2c24;position:relative;z-index:2}
+.nav{height:64px}
+.nav button,.nav a{color:#daccbc}
+.atelier-nav .brand svg{border:1px solid #806346;border-radius:50%;color:#d7ae71}
+.brand span{font:400 18px/1.04 'Cormorant Garamond',Georgia,serif;letter-spacing:.15em}.brand small{margin-top:2px;letter-spacing:.21em;color:#c6a378}
+.edition{color:#b69c7e;border-color:#564234}
+.atelier-hero{position:relative;min-height:520px;height:calc(100svh - 65px);max-height:1070px;display:grid;align-items:center;overflow:hidden;background:radial-gradient(ellipse at 69% 58%,#503727 0%,#221815 69%,#160f0d)}
+.atelier-stage,.hero-screen{position:absolute;inset:0}
+.atelier-stage{opacity:0;transition:opacity .54s ease}
+.atelier-ready .atelier-stage{opacity:1}
+.atelier-canvas{display:block;width:100%;height:100%;outline:0}
+.hero-screen{background:linear-gradient(90deg,rgba(20,13,11,.95) 1%,rgba(20,13,11,.79) 23%,rgba(20,13,11,.28) 43%,rgba(20,13,11,0) 61%),linear-gradient(0deg,#1a0e0be6 1%,#140e0a00 24%,#1c100a00 93%,#180f0d50);pointer-events:none}
+.hero-text{width:100%;position:relative;align-self:center;pointer-events:none}
+.hero-text>div{max-width:555px}
+.atelier-hero h1{font:400 clamp(68px,8.65vw,125px)/.81 'Cormorant Garamond',Georgia,serif;letter-spacing:-.044em;margin:0 0 27px;color:#f3ede4;text-shadow:0 5px 32px #100907d0}
+.atelier-hero h1 em{font-weight:400;color:#e9c791}
+.atelier-hero h1 span{color:#a68052}
+.atelier-hero .eyebrow,.game-heading .eyebrow{font:600 10px/1.5 'Manrope',sans-serif;letter-spacing:.23em;color:#d4b186;margin:0 0 25px;gap:8px}
+.eyebrow i,.hero-sign i{background:#c6a173}
+.studio-desc{max-width:305px;font:400 14px/1.7 'Manrope',sans-serif;color:#e3d5c3;margin:0 0 26px;text-shadow:0 2px 5px #1a0f0d}
+.atelier-hero .primary{pointer-events:auto;min-width:145px;justify-content:space-between;background:#e7c796;color:#211612;font-weight:bold;border-radius:3px;padding:12px 16px;box-shadow:0 10px 30px #130b08b0}
+.atelier-hero .primary:hover{background:#f6dcb2}
+.hero-sign{position:absolute;right:var(--pad);bottom:23px;letter-spacing:.18em;font:500 9px/1 'Manrope',sans-serif;color:#e8ccb0;display:flex;gap:10px;align-items:center}
+.hero-sign i{width:20px;height:1px}
+.atelier-in-game .atelier-hero{display:none}
+.atelier-game{padding-top:36px;padding-bottom:46px;min-height:73vh}
+.game-heading{display:flex;align-items:end;justify-content:space-between;gap:12px;margin-bottom:19px}
+.game-heading .eyebrow{margin:0 0 8px}
+.game-heading h2{font:400 clamp(34px,5vw,66px)/.95 'Cormorant Garamond',Georgia,serif;color:#f4e9dd;letter-spacing:-.028em;margin:0}
+.game-heading h2 em{color:#d8b383}
+.atelier-game .table-layout{grid-template-columns:minmax(0,2.05fr) minmax(245px,1fr);gap:18px}
+.atelier-board,.turncard,.scorecard,.atelier-settings{border:1px solid #49382d;background:linear-gradient(140deg,#2a201b,#1e1715 75%);border-radius:7px}
+.atelier-board{padding:14px;position:relative;min-width:0}
+.board-top{display:flex;align-items:center;min-height:38px;justify-content:space-between;gap:2px;color:#bb9b7b;padding:0 3px 8px}
+.board-actions{display:flex;align-items:center;gap:5px}
+.board-actions button,.atelier-controls button{border:1px solid #65503a;border-radius:4px;background:#2c211b;padding:5px 9px;color:#f0d8ac;font:500 12px/1.3 'Manrope',sans-serif}
+.board-actions button:hover,.atelier-controls button:hover,.quiet:hover{background:#4b3729}
+.board-actions #camera-reset,.atelier-controls{display:none}
+.atelier-playing .board-actions #camera-reset,.atelier-playing .atelier-controls{display:flex}
+.studio-board{width:100%;aspect-ratio:1.16;background:#2d1a10;border-radius:4px;overflow:hidden;touch-action:none;position:relative}
+.studio-board[hidden]{display:none}
+.studio-board:focus-visible{outline:2px solid #e8c487;outline-offset:3px}
+.studio-board .atelier-canvas{cursor:grab;touch-action:none}
+.studio-board .atelier-canvas:active{cursor:grabbing}
+.board-visually-hidden{position:absolute!important;width:1px!important;height:1px!important;overflow:hidden!important;clip-path:inset(50%);padding:0!important}
+.atelier-board .board-rim:not(.board-visually-hidden){margin:0 auto;max-width:96%}
+.board-hint{margin:8px 0 3px;color:#d5bd9f}
+.atelier-controls{align-items:center;justify-content:space-between;gap:9px;margin-top:10px;color:var(--muted);font-size:10px}
+.atelier-controls>div{display:flex;gap:5px}.atelier-controls button{min-width:29px;min-height:26px}
+#studio-board:focus-visible+.board-rim .sq:focus{outline:none}
+.atelier-game .sidebar{align-content:start;gap:12px}
+.turncard,.scorecard,.atelier-settings{padding:clamp(12px,2vw,22px)}
+.turn-row h3,.box-title h3{font:400 clamp(23px,2.9vw,33px)/1.02 'Cormorant Garamond',Georgia,serif;letter-spacing:0;color:#f2e7d8}
+.turncard .eyebrow{color:#d2aa7a}.turncard .actions #restart{white-space:nowrap}
+.outline{background:#2b211c;border-color:#5c4938;color:#f0dac0;border-radius:4px}
+.outline:hover{background:#463226;color:#fff1d9}.stone.black{background:radial-gradient(circle at 32% 20%,#9498a1,#292831 43%,#0e0c0b 74%);border-color:#7b6b57}
+#log .log-row{border-color:#4b372a}.scorecard{min-height:99px}.scroll-log{max-height:138px}.box-title>span{color:#c5a77b}
+.atelier-settings label{display:grid;grid-template-columns:75px minmax(0,1fr);align-items:center;gap:6px;font-size:12px;color:#e0c8ad}
+.material-options{display:grid;gap:7px;margin:14px 0 0}
+.material-options select{width:100%;padding:5px 7px;border-radius:3px;border:1px solid #634b39;background:#211812;color:#ead9c0;font:inherit}
+.material-options select:focus-visible{outline:2px solid #dec296;outline-offset:3px}
+body:not(.atelier-ready) #view3d,body:not(.atelier-ready) #camera-reset{display:none}
+body:not(.atelier-ready) .atelier-settings{display:none}
+footer{background:#1c1513;border-top-color:#3c2c23}.quiet{font:inherit;color:#d9c2a6;background:transparent;border:none;padding:7px;cursor:pointer}
+dialog{background:#221914;border-color:#755c42}.promotes button{background:#36281f;border-color:#694e36}.promotes button:hover{background:#613f24}
+@media(max-width:890px){.atelier-game .table-layout{grid-template-columns:minmax(0,1.75fr) minmax(216px,1fr)}.board-actions button{font-size:10px;min-height:29px}.atelier-settings label{grid-template-columns:62px minmax(0,1fr)}}
+@media(max-width:700px){
+ .nav{height:56px}.atelier-hero{height:calc(100svh - 56px);min-height:590px;max-height:860px;align-items:end}.hero-text{align-self:end;padding-bottom:67px}
+ .hero-screen{background:linear-gradient(0deg,#140e0bea 0%,#170f0bd6 22%,#170f0b20 52%,#100a0836 94%),linear-gradient(90deg,#1b0d0820,transparent)}
+ .atelier-hero h1{font-size:clamp(58px,13.8vw,87px);margin-bottom:14px}.atelier-hero .eyebrow{font-size:8px;margin:0 0 14px}.studio-desc{margin-bottom:16px;font-size:11px;max-width:233px}
+ .atelier-hero .primary{padding:9px 13px;min-width:125px}.hero-sign{font-size:8px;bottom:16px}
+ .atelier-game{padding-top:25px}.atelier-game .table-layout{grid-template-columns:1fr}.atelier-game .sidebar{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.atelier-settings{grid-column:1/-1}
+ .studio-board{aspect-ratio:.98}.atelier-controls{font-size:9px}.board-top{padding-bottom:6px}.atelier-board{padding:8px}.game-heading h2{font-size:41px}
+ .game-heading>.outline{white-space:nowrap;font-size:10px;padding:7px 9px}
+ .turn-row,.box-title{gap:7px}.turncard .actions{gap:5px}.turncard .actions button{font-size:10px;padding:5px 7px}
+ .scroll-log{max-height:98px}
+}
+@media(max-width:400px){.board-actions button{padding:4px 6px}.atelier-game .sidebar{grid-template-columns:1fr}.atelier-settings{grid-column:auto}.game-heading h2{font-size:35px}.game-heading>.outline{padding-inline:6px}}
+@media(prefers-reduced-motion:reduce){.atelier-stage{transition:none}}
+
+
+.atelier-transition .hero-text,.atelier-transition .hero-sign{opacity:0;transition:opacity .63s ease}.atelier-transition .hero-screen{opacity:.35;transition:opacity .68s ease}
+@media(max-width:700px){.hero-text{margin:auto auto 0;}.hero-text .studio-desc{color:#f4dcc1}.hero-screen{background:linear-gradient(0deg,#140e0bf0 0%,#170f0bba 22%,#170f0b11 57%,#100a0816 94%)}}
