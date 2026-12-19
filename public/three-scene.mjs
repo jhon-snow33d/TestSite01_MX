@@ -3,7 +3,7 @@ import * as THREE from './vendor/three.module.js';
 const host=document.querySelector('#board');
 let renderer=null;
 try{renderer=new THREE.WebGLRenderer({antialias:true,alpha:true});}catch(error){console.warn('WebGL unavailable; using accessible CSS chessboard fallback.',error)}
-if(renderer){renderer.setPixelRatio(Math.min(devicePixelRatio||1,2));renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;renderer.domElement.className='chess-canvas';renderer.domElement.setAttribute('aria-label','Объёмная шахматная доска. Нажмите на фигуру, затем на поле хода.');host.append(renderer.domElement);}
+if(renderer){renderer.setPixelRatio(Math.min(devicePixelRatio||1,2));renderer.outputColorSpace=THREE.SRGBColorSpace;renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;renderer.domElement.className='chess-canvas';renderer.domElement.style.removeProperty('display');renderer.domElement.setAttribute('aria-label','Объёмная шахматная доска. Нажмите на фигуру, затем на поле хода.');host.append(renderer.domElement);}
 const scene=new THREE.Scene();scene.background=new THREE.Color('#111b15');
 const camera=new THREE.PerspectiveCamera(35,1,.1,100);camera.position.set(0,11,13);camera.lookAt(0,0,0);
 scene.add(new THREE.HemisphereLight(0xdce8d0,0x342719,2.0));
